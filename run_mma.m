@@ -7,8 +7,8 @@ close all; clear; clc;
 % Параметры задачи
 m    = 1;
 x0   = [0.8; 0.8];
-xmin = [0; 0];
-xmax = [1; 1];
+xmin = [-1; -1];
+xmax = [2; 2];
 
 c      = [1000];
 d      = [1];
@@ -39,6 +39,7 @@ contour(x1g, x2g, f0grid, 20, 'ShowText','on');
 colormap(parula);
 colorbar;
 xlabel('x_1'); ylabel('x_2');
+title('MMA: линии уровня и точки x_0, x^*');
 
 % Начальное приближение x0
 plot(x0(1), x0(2), 'ko', 'MarkerSize', 8, ...

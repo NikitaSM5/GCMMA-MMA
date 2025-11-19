@@ -2,8 +2,8 @@ clear; clc;
 
 % Исходные параметры
 x0     = [0.8; 0.8];
-xmin   = [0; 0];
-xmax   = [1; 1];
+xmin   = [-1; -1];
+xmax   = [2; 2];
 m      = 1;
 c      = [1000];
 d      = [1];
@@ -39,10 +39,6 @@ colorbar;
 xlabel('x_1'); ylabel('x_2');
 title('GCMMA: линии уровня и точки x_0, x^*');
 
-% --- ограничение f1(x) = x1 + x2 - 2 ----
-x1c = linspace(-1, 2, 200);
-x2c = 2 - x1c;
-plot(x1c, x2c, 'r--', 'LineWidth', 1.5, 'DisplayName', 'f_1(x)=0');
 
 % --- точки ---
 plot(x0(1),   x0(2),   'ko', 'MarkerSize', 8, ...
